@@ -21,7 +21,7 @@ const myServer = http.createServer((req, res) => {
    
 
     switch (myUrl.pathname) {
-        case "/": res.end("Welcome Home");
+        case "/": res.end("Welcome Home");       
             
             break;
         case "/about": 
